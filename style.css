@@ -1,0 +1,80 @@
+body {
+ background-color: rgb(225, 213, 213);
+ scrollbar-width: 10px;
+}
+
+.bg {
+  filter: blur(2px);
+  width: 100%;
+}
+
+.result {
+  width: 100%;
+  position: relative;
+}
+
+.resultHeader {
+  position: absolute;
+  z-index: 5;
+  text-align: center;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  top: 5px
+}
+
+.resultHeader h1, .resultHeader h2 {
+  margin: 0px;
+}
+
+.settingPiece {
+  background-color: rgb(241, 172, 172);
+  padding: 5px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.comment {
+  background-color: rgba(255, 255, 255, 0.718);
+  position: absolute;
+  width: 80%;
+  padding: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 10px;
+  touch-action: none;
+  z-index: 10;
+}
+.comment p {
+  margin: 3px
+}
+
+.commentService {
+  margin-bottom: 10px !important;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* .commentText {
+ 
+} */
+
+.commentClient {
+  font-style: italic;
+  font-size: 12px;
+}
+
+.commentClient:before {
+  content: '— ';
+}
+
+.logo {
+  width: 80px;
+}
+
+.stars {
+  width: 100px;
+}
